@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yuvasri A — Frontend Developer &amp; UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Yuvasri A — Frontend Developer, UI/UX Designer and aspiring Full Stack Developer.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23080b0f'/%3E%3Ctext x='50' y='72' font-size='62' font-weight='700' text-anchor='middle' fill='%23e4b86d' font-family='Georgia,serif'%3EY%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Atmospheric Ambient Canvas -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-grid"></div>
+    <div class="ambient-orb orb-gold"></div>
+    <div class="ambient-orb orb-teal"></div>
+    <div class="noise-overlay"></div>
+  </div>
+
+  <!-- Top Scroll Progress -->
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress-bar" id="scrollProgress"></span>
+  </div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav-wrap">
+    <nav class="navbar" id="navbar" aria-label="Primary navigation">
+      <a href="#home" class="logo">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span>Yuvasri</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certs</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <div class="nav-end">
+        <a href="#contact" class="nav-cta">
+          <span>Let's Talk</span>
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-inner">
+      <span class="drawer-kicker">Navigation</span>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- ============ PAGE 1: HERO (FULL-SCREEN VIDEO STAGE, NO PHOTO) ============ -->
+  <section class="section hero" id="home">
+    <!-- Full-screen Introduction Video with Original Audio -->
+    <div class="hero-video-stage">
+      <video
+        id="heroVideo"
+        class="hero-video"
+        src="assets/video/yuvasri-introduction.mp4"
+        autoplay
+        playsinline
+        loop
+        preload="metadata"
+      ></video>
+      <div class="hero-scrim-left" aria-hidden="true"></div>
+      <div class="hero-scrim-bottom" aria-hidden="true"></div>
+      <div class="hero-glow" id="heroGlow" aria-hidden="true"></div>
+    </div>
+
+    <div class="hero-shell">
+      <div class="hero-copy">
+        <p class="pill">
+          <span class="pill-dot" aria-hidden="true"></span>
+          Open to internships &amp; freelance work
+        </p>
+
+        <h1 class="display hero-name">
+          Yuvasri A<span class="grad-text">.</span>
+        </h1>
+
+        <div class="hero-role-bar">
+          <span class="role-prefix">00 //</span>
+          <div class="hero-roles" id="heroRoles" aria-live="polite">
+            <span class="role-item is-active">Frontend Developer</span>
+            <span class="role-item">UI/UX Designer</span>
+            <span class="role-item">Aspiring Full Stack Developer</span>
+          </div>
+        </div>
+
+        <p class="hero-intro">
+          Third-year Computer Science Engineering student who builds clean, fast interfaces and designs experiences people enjoy using. Currently deepening my full-stack skills while shipping real projects — from donation platforms to campus workflow systems.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#" class="btn btn-primary" id="resumeBtn">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+            Resume
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Contact
+          </a>
+          <div class="hero-socials">
+            <a href="https://github.com/yuvasri0508" target="_blank" rel="noopener noreferrer" class="btn btn-icon" aria-label="GitHub">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/yuvasri-a-090140381" target="_blank" rel="noopener noreferrer" class="btn btn-icon" aria-label="LinkedIn">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/><path d="M10 9h4v2.5c.6-1.1 2-2.7 4.4-2.7 3.3 0 5.1 2.1 5.1 6V21h-4v-5.8c0-1.7 0-3.9-2.4-3.9s-2.8 1.8-2.8 3.8V21h-4z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visible Video & Original Audio Controls Dock -->
+      <div class="video-hud" id="videoHud" role="region" aria-label="Introduction video controls">
+        <div class="video-hud-header">
+          <div class="video-hud-badge">
+            <span class="eq-bars" id="eqBars" aria-hidden="true">
+              <i></i><i></i><i></i><i></i>
+            </span>
+            <span class="video-hud-title">Voice Intro Reel</span>
+          </div>
+          <span class="video-time" id="videoTime">0:00 / 0:17</span>
+        </div>
+
+        <div class="video-progress-wrap" id="videoProgressWrap" role="slider" tabindex="0" aria-label="Video timeline" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="video-progress-track">
+            <div class="video-progress-fill" id="videoProgressFill"></div>
+          </div>
+        </div>
+
+        <div class="video-controls-row">
+          <button type="button" class="v-btn" id="playPauseBtn" aria-label="Pause video">
+            <svg class="ic icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+            <svg class="ic icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
+            <span id="playPauseLabel">Pause</span>
+          </button>
+
+          <button type="button" class="v-btn v-btn-audio" id="muteToggleBtn" aria-label="Toggle video sound">
+            <svg class="ic icon-unmuted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            <svg class="ic icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+            <span id="muteLabel">Sound On</span>
+          </button>
+
+          <button type="button" class="v-btn v-btn-icon" id="replayBtn" aria-label="Replay introduction video from start" title="Replay">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+          </button>
+        </div>
+
+        <button type="button" class="audio-unlock-hint" id="audioUnlockHint">
+          <span class="pulse-ring" aria-hidden="true"></span>
+          <span>Tap to unmute Yuvasri's voice intro</span>
+        </button>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-hint" aria-label="Scroll to About section">
+      <span>Scroll</span>
+      <span class="line"></span>
+    </a>
+  </section>
+
+  <!-- Kinetic Architectural Ticker -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Frontend Engineering</span><i class="sep">✦</i>
+      <span>UI / UX Design</span><i class="sep">✦</i>
+      <span>React &amp; Vite</span><i class="sep">✦</i>
+      <span>Firebase Systems</span><i class="sep">✦</i>
+      <span>Design Systems</span><i class="sep">✦</i>
+      <span>Full-Stack Builds</span><i class="sep">✦</i>
+      <span>Chennai, India</span><i class="sep">✦</i>
+      <span>Frontend Engineering</span><i class="sep">✦</i>
+      <span>UI / UX Design</span><i class="sep">✦</i>
+      <span>React &amp; Vite</span><i class="sep">✦</i>
+      <span>Firebase Systems</span><i class="sep">✦</i>
+      <span>Design Systems</span><i class="sep">✦</i>
+      <span>Full-Stack Builds</span><i class="sep">✦</i>
+      <span>Chennai, India</span><i class="sep">✦</i>
+    </div>
+  </div>
+
+  <!-- ============ PAGE 2: ABOUT (WITH PROFILE IMAGE) ============ -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="sec-head-split">
+        <div>
+          <span class="eyebrow"><span class="idx">01</span> About Me</span>
+          <h2 class="display sec-title">
+            Building interfaces with code, <span class="serif-italic">designing experiences</span> with intent.
+          </h2>
+        </div>
+        <p class="sec-kicker-note">Villupuram, Tamil Nadu · B.E. CSE '28</p>
+      </div>
+
+      <div class="about-layout">
+        <!-- Profile Portrait Showcase (Second Page) -->
+        <div class="portrait-stage reveal-el">
+          <div class="portrait-frame">
+            <div class="portrait-corner tl" aria-hidden="true"></div>
+            <div class="portrait-corner br" aria-hidden="true"></div>
+            <img src="assets/images/image2.jpeg" alt="Yuvasri A — Frontend Developer and UI/UX Designer" class="portrait-img">
+            <div class="portrait-scrim" aria-hidden="true"></div>
+            <div class="portrait-caption">
+              <span class="pc-role">Yuvasri A</span>
+              <span class="pc-loc">Frontend &amp; UI/UX</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Story + Details + Counters -->
+        <div class="about-content">
+          <article class="surface-card ab-main reveal-el">
+            <div class="card-topline">
+              <span class="eyebrow eyebrow-sm">Who I Am</span>
+              <span class="mono-chip">Profile // 2026</span>
+            </div>
+            <p class="ab-lead">
+              I'm a third-year Computer Science Engineering student based in Villupuram, Tamil Nadu, with a strong pull toward frontend development and interface design. Alongside coursework, I take on freelance and personal projects — building full-stack applications, refining design systems, and shipping products end to end. I care about the small details: spacing, motion, and how a product feels to use, not just how it looks.
+            </p>
+          </article>
+
+          <div class="about-cards-row">
+            <article class="surface-card ab-edu reveal-el">
+              <div class="b-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>
+              </div>
+              <h4>Education</h4>
+              <p class="muted">B.E. Computer Science &amp; Engineering — 3rd Year<br>Expected Graduation: 2028</p>
+            </article>
+
+            <article class="surface-card ab-obj reveal-el">
+              <div class="b-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg>
+              </div>
+              <h4>Career Objective</h4>
+              <p class="muted">To grow into a full-stack developer who designs and builds products that are fast, accessible, and genuinely enjoyable to use.</p>
+            </article>
+          </div>
+
+          <div class="ab-stats">
+            <div class="surface-card stat-card reveal-el">
+              <div class="stat-num"><span class="counter" data-target="3">0</span></div>
+              <div class="stat-lbl">Year of Study</div>
+            </div>
+            <div class="surface-card stat-card reveal-el">
+              <div class="stat-num"><span class="counter" data-target="4">0</span>+</div>
+              <div class="stat-lbl">Projects Shipped</div>
+            </div>
+            <div class="surface-card stat-card reveal-el">
+              <div class="stat-num"><span class="counter" data-target="6">0</span>+</div>
+              <div class="stat-lbl">Certifications</div>
+            </div>
+            <div class="surface-card stat-card reveal-el">
+              <div class="stat-num"><span class="counter" data-target="4">0</span></div>
+              <div class="stat-lbl">Skill Categories</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="sec-head reveal-el">
+        <span class="eyebrow"><span class="idx">02</span> Skills &amp; Technologies</span>
+        <h2 class="display sec-title">The stack <span class="serif-italic">I build with.</span></h2>
+        <p class="sec-sub">A blend of frontend engineering, design tooling, and the fundamentals that hold it all together.</p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="surface-card skill-card sk-1 reveal-el">
+          <div class="sk-head">
+            <div class="b-icon b-icon-teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <span class="sk-num">01</span>
+          </div>
+          <h4>Frontend Development</h4>
+          <div class="tag-row">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">React</span>
+            <span class="tag">Vite</span>
+          </div>
+        </article>
+
+        <article class="surface-card skill-card sk-2 reveal-el">
+          <div class="sk-head">
+            <div class="b-icon b-icon-gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+            </div>
+            <span class="sk-num">02</span>
+          </div>
+          <h4>Backend &amp; Tools</h4>
+          <div class="tag-row">
+            <span class="tag">Node.js</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+          </div>
+        </article>
+
+        <article class="surface-card skill-card sk-3 reveal-el">
+          <div class="sk-head">
+            <div class="b-icon b-icon-gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><circle cx="11" cy="11" r="2"/></svg>
+            </div>
+            <span class="sk-num">03</span>
+          </div>
+          <h4>UI / UX Design</h4>
+          <div class="tag-row">
+            <span class="tag">Figma</span>
+            <span class="tag">Design Systems</span>
+            <span class="tag">Wireframing</span>
+            <span class="tag">Prototyping</span>
+          </div>
+        </article>
+
+        <article class="surface-card skill-card sk-4 reveal-el">
+          <div class="sk-head">
+            <div class="b-icon b-icon-teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+            <span class="sk-num">04</span>
+          </div>
+          <h4>Core Fundamentals</h4>
+          <div class="tag-row">
+            <span class="tag">DSA</span>
+            <span class="tag">OOP</span>
+            <span class="tag">C</span>
+            <span class="tag">Java</span>
+            <span class="tag">Python</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="sec-head reveal-el">
+        <span class="eyebrow"><span class="idx">03</span> Selected Work</span>
+        <h2 class="display sec-title">Projects <span class="serif-italic">I've shipped.</span></h2>
+        <p class="sec-sub">A mix of academic builds and self-initiated products — each one a chance to sharpen both engineering and design instincts.</p>
+      </div>
+
+      <div class="projects-showcase">
+        <!-- Featured Wide Showcase Card -->
+        <article class="surface-card project-card is-featured reveal-el" data-project="blood">
+          <span class="pj-badge">
+            <svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.6 2.3 7.2-6.3-4.6-6.3 4.6 2.3-7.2-6-4.6h7.6z"/></svg>
+            Featured
+          </span>
+
+          <div class="pv pv-1">
+            <div class="pv-radar" aria-hidden="true">
+              <span class="radar-ring r1"></span>
+              <span class="radar-ring r2"></span>
+            </div>
+            <div class="pv-icon-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/><polyline points="7 12 9.5 12 11 9.5 13 14.5 14.5 12 17 12"/></svg>
+            </div>
+            <div class="pv-meta-pills" aria-hidden="true">
+              <span>Emergency Match</span>
+              <span>Live Donor Profiles</span>
+            </div>
+          </div>
+
+          <div class="pj-body">
+            <span class="pj-index">Project 01 // Healthcare Platform</span>
+            <h4>Smart Blood Donation Platform</h4>
+            <p>A modern blood donation and emergency donor matching platform that helps users quickly find compatible blood donors, request emergency blood, manage donor profiles, and promote safe blood donation through a user-friendly interface.</p>
+            <div class="tag-row">
+              <span class="tag">React</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Firebase</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/yuvasri-deva" target="_blank" rel="noopener noreferrer" class="pl-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </a>
+              <button type="button" class="pl-btn pl-btn-ghost view-details-btn" data-project="blood">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
+                View Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Secondary 3-Column Row -->
+        <div class="projects-subgrid">
+          <article class="surface-card project-card reveal-el" data-project="resume">
+            <div class="pv pv-2">
+              <div class="pv-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <span class="pv-label">ATS Score Engine</span>
+            </div>
+            <div class="pj-body">
+              <span class="pj-index">Project 02</span>
+              <h4>AI Resume Analyzer</h4>
+              <p>An AI-assisted tool that reviews resumes, scores them against job descriptions, and suggests targeted improvements for better ATS matching.</p>
+              <div class="tag-row">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">OpenAI API</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/yuvasri-deva" target="_blank" rel="noopener noreferrer" class="pl-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  GitHub
+                </a>
+                <button type="button" class="pl-btn pl-btn-ghost view-details-btn" data-project="resume">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="surface-card project-card reveal-el" data-project="od">
+            <div class="pv pv-3">
+              <div class="pv-flow" aria-hidden="true">
+                <span class="flow-node">Student</span>
+                <span class="flow-line"></span>
+                <span class="flow-node">Advisor</span>
+                <span class="flow-line"></span>
+                <span class="flow-node is-done">HOD</span>
+              </div>
+              <span class="pv-label">Campus Workflow</span>
+            </div>
+            <div class="pj-body">
+              <span class="pj-index">Project 03</span>
+              <h4>Smart OD System</h4>
+              <p>Multi-role On-Duty request &amp; approval platform for Mailam Engineering College, Firebase-backed end to end.</p>
+              <div class="tag-row">
+                <span class="tag">React</span>
+                <span class="tag">Firebase</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/yuvasri-deva" target="_blank" rel="noopener noreferrer" class="pl-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  GitHub
+                </a>
+                <button type="button" class="pl-btn pl-btn-ghost view-details-btn" data-project="od">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="surface-card project-card reveal-el" data-project="timetable">
+            <div class="pv pv-4">
+              <div class="pv-matrix" aria-hidden="true">
+                <i></i><i class="on"></i><i></i><i></i>
+                <i class="on"></i><i></i><i class="on"></i><i></i>
+                <i></i><i></i><i></i><i class="on"></i>
+              </div>
+              <span class="pv-label">Heuristic Solver</span>
+            </div>
+            <div class="pj-body">
+              <span class="pj-index">Project 04</span>
+              <h4>AI Timetable Optimization</h4>
+              <p>A scheduling engine that generates conflict-free academic timetables using optimization heuristics, balancing faculty load and room availability.</p>
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">Heuristics</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/yuvasri-deva" target="_blank" rel="noopener noreferrer" class="pl-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  GitHub
+                </a>
+                <button type="button" class="pl-btn pl-btn-ghost view-details-btn" data-project="timetable">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATIONS ============ -->
+  <section class="section certs-section" id="certifications">
+    <div class="container">
+      <div class="sec-head reveal-el">
+        <span class="eyebrow"><span class="idx">04</span> Certifications</span>
+        <h2 class="display sec-title">Learning, <span class="serif-italic">formalized.</span></h2>
+        <p class="sec-sub">Cloud programs, courses, and contests that back up the skills above.</p>
+      </div>
+
+      <div class="certs-grid">
+        <article class="surface-card cert-card reveal-el">
+          <span class="cert-ribbon" aria-hidden="true"></span>
+          <div class="cert-top">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 0-9 6 6 0 0 0-11.4-1.5A4.5 4.5 0 0 0 6.5 19h11z"/></svg></div>
+            <span class="cert-tag">Cloud</span>
+          </div>
+          <h4>AWS Academy Cloud Foundations</h4>
+          <div class="cert-meta">AWS Academy</div>
+        </article>
+
+        <article class="surface-card cert-card reveal-el">
+          <span class="cert-ribbon" aria-hidden="true"></span>
+          <div class="cert-top">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 0-9 6 6 0 0 0-11.4-1.5A4.5 4.5 0 0 0 6.5 19h11z"/></svg></div>
+            <span class="cert-tag">Cloud</span>
+          </div>
+          <h4>Microsoft Azure Course Completion</h4>
+          <div class="cert-meta">Microsoft</div>
+        </article>
+
+        <article class="surface-card cert-card reveal-el">
+          <span class="cert-ribbon" aria-hidden="true"></span>
+          <div class="cert-top">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 18v3"/></svg></div>
+            <span class="cert-tag">Core Skills</span>
+          </div>
+          <h4>Digital Application Fundamentals</h4>
+          <div class="cert-meta">FutureSkills Prime</div>
+        </article>
+
+        <article class="surface-card cert-card reveal-el">
+          <span class="cert-ribbon" aria-hidden="true"></span>
+          <div class="cert-top">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3a2 2 0 0 1 0 4h-1"/><path d="M7 5H4a2 2 0 0 0 0 4h1"/></svg></div>
+            <span class="cert-tag">Hackathon</span>
+          </div>
+          <h4>GDG TechSprint Hackathon</h4>
+          <div class="cert-meta">Google Developer Groups · Participation</div>
+        </article>
+
+        <article class="surface-card cert-card reveal-el">
+          <span class="cert-ribbon" aria-hidden="true"></span>
+          <div class="cert-top">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3a2 2 0 0 1 0 4h-1"/><path d="M7 5H4a2 2 0 0 0 0 4h1"/></svg></div>
+            <span class="cert-tag">Competitive Programming</span>
+          </div>
+          <h4>ICPC Chennai Multi Provincial Contest</h4>
+          <div class="cert-meta">ICPC · Participation</div>
+        </article>
+
+        <article class="surface-card cert-card reveal-el">
+          <span class="cert-ribbon" aria-hidden="true"></span>
+          <div class="cert-top">
+            <div class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+            <span class="cert-tag">Frontend</span>
+          </div>
+          <h4>Web Designing Using HTML &amp; CSS</h4>
+          <div class="cert-meta">Ethnotech Academy</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="surface-card contact-panel reveal-el">
+        <div class="contact-left">
+          <span class="eyebrow"><span class="idx">05</span> Get In Touch</span>
+          <h2 class="display sec-title">Let's build <span class="serif-italic">something great.</span></h2>
+          <p class="sec-sub">Open to internships, freelance frontend work, and collaborations. Reach out through any channel below.</p>
+
+          <div class="contact-tiles">
+            <a class="contact-tile" href="mailto:yuvasria0508@gmail.com">
+              <div class="ci-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></div>
+              <div class="ci-copy">
+                <div class="ci-lbl">Email</div>
+                <div class="ci-val">yuvasria0508@gmail.com</div>
+              </div>
+            </a>
+
+            <a class="contact-tile" href="tel:+919786991117">
+              <div class="ci-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13 1 .36 1.99.68 2.94a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.14-1.25a2 2 0 0 1 2.11-.45c.95.32 1.94.55 2.94.68A2 2 0 0 1 22 16.92z"/></svg></div>
+              <div class="ci-copy">
+                <div class="ci-lbl">Phone</div>
+                <div class="ci-val">+91 9786991117</div>
+              </div>
+            </a>
+
+            <a class="contact-tile" href="https://linkedin.com/in/yuvasri-a-090140381" target="_blank" rel="noopener noreferrer">
+              <div class="ci-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/><path d="M10 9h4v2.5c.6-1.1 2-2.7 4.4-2.7 3.3 0 5.1 2.1 5.1 6V21h-4v-5.8c0-1.7 0-3.9-2.4-3.9s-2.8 1.8-2.8 3.8V21h-4z"/></svg></div>
+              <div class="ci-copy">
+                <div class="ci-lbl">LinkedIn</div>
+                <div class="ci-val">/in/yuvasri-a-090140381</div>
+              </div>
+            </a>
+
+            <a class="contact-tile" href="https://github.com/yuvasri0508" target="_blank" rel="noopener noreferrer">
+              <div class="ci-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2z"/></svg></div>
+              <div class="ci-copy">
+                <div class="ci-lbl">GitHub</div>
+                <div class="ci-val">/yuvasri0508</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="fname">Name</label>
+              <input type="text" id="fname" name="name" placeholder="Your name" required>
+            </div>
+            <div class="field">
+              <label for="femail">Email</label>
+              <input type="email" id="femail" name="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" name="subject" placeholder="What's this about?">
+          </div>
+          <div class="field">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" name="message" placeholder="Tell me a bit about your project or opportunity..." required></textarea>
+          </div>
+          <div class="submit-row">
+            <button type="submit" class="btn btn-primary">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              Send Message
+            </button>
+            <span class="form-note" id="formNote" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Designed &amp; built by <a href="https://github.com/yuvasri-deva" target="_blank" rel="noopener noreferrer">Yuvasri🩷</a> · © <span id="year"></span></p>
+      <a href="#home" class="back-top" aria-label="Back to top">
+        <span>Top</span>
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ============ PROJECT DETAILS MODAL ============ -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="pmClose" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <span class="eyebrow" id="pmCategory">Project Overview</span>
+      <h3 class="display modal-title" id="pmTitle"></h3>
+      <p class="modal-desc" id="pmDesc"></p>
+      <div class="modal-highlights" id="pmHighlights"></div>
+      <div class="tag-row" id="pmTags"></div>
+      <div class="modal-actions">
+        <a href="https://github.com/yuvasri-deva" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="pmGithub">View on GitHub</a>
+        <button type="button" class="btn btn-ghost" id="pmDoneBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ RESUME PREVIEW MODAL ============ -->
+  <div class="modal-backdrop" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="rmTitle" hidden>
+    <div class="modal-card modal-card-wide">
+      <button type="button" class="modal-close no-print" id="rmClose" aria-label="Close resume preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="resume-sheet" id="resumeSheet">
+        <div class="resume-head">
+          <img src="assets/images/image1.jpeg" alt="Yuvasri A formal portrait" class="resume-avatar">
+          <div>
+            <h3 class="display" id="rmTitle">Yuvasri A</h3>
+            <p class="resume-subtitle">Frontend Developer · UI/UX Designer · Aspiring Full Stack Developer</p>
+            <p class="resume-contact-line">Villupuram, Tamil Nadu · yuvasria0508@gmail.com · +91 9786991117</p>
+          </div>
+        </div>
+        <div class="resume-grid">
+          <div>
+            <h5>Career Objective</h5>
+            <p>To grow into a full-stack developer who designs and builds products that are fast, accessible, and genuinely enjoyable to use.</p>
+            <h5>Education</h5>
+            <p>B.E. Computer Science &amp; Engineering — 3rd Year (Expected Graduation: 2028)</p>
+            <h5>Skills</h5>
+            <p><strong>Frontend:</strong> HTML5, CSS3, JavaScript, React, Vite<br>
+               <strong>Backend &amp; Tools:</strong> Node.js, Firebase, REST APIs, Git, GitHub<br>
+               <strong>UI/UX:</strong> Figma, Design Systems, Wireframing, Prototyping<br>
+               <strong>Core:</strong> DSA, OOP, C, Java, Python</p>
+          </div>
+          <div>
+            <h5>Projects</h5>
+            <ul class="resume-list">
+              <li><strong>Smart Blood Donation Platform</strong> — React, JavaScript, Firebase, HTML, CSS</li>
+              <li><strong>AI Resume Analyzer</strong> — React, Node.js, OpenAI API</li>
+              <li><strong>Smart OD System</strong> — React, Firebase (Mailam Engineering College)</li>
+              <li><strong>AI Timetable Optimization</strong> — Python, Heuristics</li>
+            </ul>
+            <h5>Certifications</h5>
+            <ul class="resume-list">
+              <li>AWS Academy Cloud Foundations</li>
+              <li>Microsoft Azure Course Completion</li>
+              <li>Digital Application Fundamentals (FutureSkills Prime)</li>
+              <li>GDG TechSprint Hackathon (Google Developer Groups)</li>
+              <li>ICPC Chennai Multi Provincial Contest</li>
+              <li>Web Designing Using HTML &amp; CSS (Ethnotech Academy)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="modal-actions no-print">
+        <button type="button" class="btn btn-primary" id="printResumeBtn">Print / Save as PDF</button>
+        <button type="button" class="btn btn-ghost" id="rmDoneBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
